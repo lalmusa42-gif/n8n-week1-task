@@ -643,7 +643,7 @@ n8n-week1-task/
 
 ## 14. 👤 Author
 
-**Name:** _Your Name Here_
+**Name:** Muhammad Musa
 **Role:** Intern, CODIORA HOUSE (PRIVATE) LIMITED
 **Task:** Intermediate Task 26 – Automated Customer Inquiry Management Workflow (Week 1)
 
